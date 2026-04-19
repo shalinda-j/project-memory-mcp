@@ -1,4 +1,4 @@
-{
+﻿{
   "summary": "Project Memory MCP with Full IDE Log Integration",
   "version": "3.0.0",
   "status": "phase2_complete",
@@ -22,7 +22,7 @@
   "features": {
     "ide_log_scanning": "Real-time file watching + periodic scan",
     "log_parsing": "Multi-format (Cursor, Claude, OpenClaw, VS Code)",
-    "layer_processing": "L0→L1→L2→L3 compression pipeline",
+    "layer_processing": "L0â†’L1â†’L2â†’L3 compression pipeline",
     "import_scheduler": "Background daily imports with limits",
     "crosside_context": "Unified memory from all IDE sources",
     "daily_limits": "Max files/bytes per day to prevent overload",
@@ -32,7 +32,7 @@
     "L0_to_L1": "50%",
     "L1_to_L2": "90%",
     "L2_to_L3": "99%",
-    "total": "1GB logs → 5MB context"
+    "total": "1GB logs â†’ 5MB context"
   },
   "performance": {
     "scan_time": "<5s per 1000 files",
@@ -43,5 +43,5 @@
   "created": "2026-04-19",
   "phase1_completed": "2026-04-19 12:22",
   "phase2_completed": "2026-04-19 12:45",
-  "author": "Jeni (Work360)"
+  "author": "Shalinda Jayasinghe"
 }

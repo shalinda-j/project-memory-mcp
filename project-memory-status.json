@@ -1,4 +1,4 @@
-{
+﻿{
   "summary": "Project Memory MCP - Persistent memory and continuous learning for AI agents",
   "version": "1.0.0",
   "status": "complete",
@@ -26,5 +26,5 @@
     "openclaw": "integrations/openclaw-integration.md"
   },
   "created": "2026-04-19",
-  "author": "Jeni (Work360)"
+  "author": "Shalinda Jayasinghe"
 }

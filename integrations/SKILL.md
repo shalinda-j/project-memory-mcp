@@ -1,11 +1,11 @@
----
+﻿---
 summary: "Project Memory MCP skill - Persistent memory and continuous learning for AI agents"
 autoclaw.schema: "skill/v1"
 skill.name: "project-memory"
 skill.version: "1.0.0"
 skill.description: "Connect to Project Memory MCP for persistent memory across sessions and continuous learning"
 skill.category: "memory"
-skill.author: "Jeni (Work360)"
+skill.author: "Shalinda Jayasinghe"
 ---
 
 # Project Memory MCP Skill
@@ -54,17 +54,17 @@ C:\Users\user\.openclaw-autoclaw\workspace\project-memory-mcp\dist\index.js
 
 ```
 1. session_create(project_id, tool_name="openclaw", model)
-   → Returns session_id
+   â†’ Returns session_id
 
 2. memory_save(type="message", session_id, content={role, content})
-   → Save each message as chat progresses
+   â†’ Save each message as chat progresses
 ```
 
 ### Pattern 2: Before Processing Query
 
 ```
 1. context_build(project_id, query, max_tokens=2000)
-   → Returns formatted context with:
+   â†’ Returns formatted context with:
    - Project info
    - Recent messages
    - Key decisions
@@ -88,10 +88,10 @@ C:\Users\user\.openclaw-autoclaw\workspace\project-memory-mcp\dist\index.js
 
 ```
 1. memory_learn(session_id)
-   → Extracts patterns from session
+   â†’ Extracts patterns from session
 
 2. session_end(session_id, summary)
-   → Saves summary and closes session
+   â†’ Saves summary and closes session
 ```
 
 ## Database Tables
@@ -135,4 +135,4 @@ When you receive a message:
 7. On session end, call `memory_learn` and `session_end`
 
 ---
-*Skill by Jeni 🦞*
+*Skill by Jeni ðŸ¦ž*

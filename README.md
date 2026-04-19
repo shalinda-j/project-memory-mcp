@@ -1,4 +1,4 @@
-# Project Memory MCP
+﻿# Project Memory MCP
 
 **Persistent Memory & Continuous Learning MCP for AI Agents**
 
@@ -6,7 +6,7 @@
 
 This MCP server acts as a persistent memory layer for AI agents, storing all interactions, learning from them, and providing instant project context to any AI tool.
 
-## ✅ Status: Working
+## âœ… Status: Working
 
 - **Database**: SQLite (sql.js - pure JavaScript, no native compilation)
 - **MCP Protocol**: Full support for tools and resources
@@ -89,27 +89,27 @@ See `integrations/openclaw-integration.md`
 
 ```
 project-memory-mcp/
-├── src/
-│   ├── index.ts           # MCP server entry
-│   ├── database/
-│   │   ├── connection.ts  # sql.js SQLite
-│   │   └── schema.sql     # Database schema
-│   ├── tools/
-│   │   └── memory.ts      # Core MCP tools
-│   ├── learning/
-│   │   ├── importance.ts  # O(1) scoring
-│   │   ├── patterns.ts    # Pattern extraction
-│   │   ├── compression.ts # Knowledge compression
-│   │   └── scheduler.ts   # Background jobs
-│   └── context/
-│   │   └── builder.ts     # Context assembly
-├── dist/                  # Compiled JS
-├── data/
-│   └── memory.db          # SQLite database
-└── integrations/
-    ├── claude-desktop-config.json
-    ├── cursor-mcp-config.json
-    └── openclaw-integration.md
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ index.ts           # MCP server entry
+â”‚   â”œâ”€â”€ database/
+â”‚   â”‚   â”œâ”€â”€ connection.ts  # sql.js SQLite
+â”‚   â”‚   â””â”€â”€ schema.sql     # Database schema
+â”‚   â”œâ”€â”€ tools/
+â”‚   â”‚   â””â”€â”€ memory.ts      # Core MCP tools
+â”‚   â”œâ”€â”€ learning/
+â”‚   â”‚   â”œâ”€â”€ importance.ts  # O(1) scoring
+â”‚   â”‚   â”œâ”€â”€ patterns.ts    # Pattern extraction
+â”‚   â”‚   â”œâ”€â”€ compression.ts # Knowledge compression
+â”‚   â”‚   â””â”€â”€ scheduler.ts   # Background jobs
+â”‚   â””â”€â”€ context/
+â”‚   â”‚   â””â”€â”€ builder.ts     # Context assembly
+â”œâ”€â”€ dist/                  # Compiled JS
+â”œâ”€â”€ data/
+â”‚   â””â”€â”€ memory.db          # SQLite database
+â””â”€â”€ integrations/
+    â”œâ”€â”€ claude-desktop-config.json
+    â”œâ”€â”€ cursor-mcp-config.json
+    â””â”€â”€ openclaw-integration.md
 ```
 
 ## Background Tasks (Automatic)
@@ -124,11 +124,11 @@ project-memory-mcp/
 
 | Metric | Target | Actual |
 |--------|--------|--------|
-| Save operation | < 10ms | ✅ ~5ms |
-| Search operation | < 100ms | ✅ ~50ms |
-| CPU usage | < 5% | ✅ ~1% |
-| GPU usage | 0% | ✅ 0% |
-| Memory usage | < 100MB | ✅ ~30MB |
+| Save operation | < 10ms | âœ… ~5ms |
+| Search operation | < 100ms | âœ… ~50ms |
+| CPU usage | < 5% | âœ… ~1% |
+| GPU usage | 0% | âœ… 0% |
+| Memory usage | < 100MB | âœ… ~30MB |
 
 ## Database Tables
 
@@ -151,4 +151,4 @@ project-memory-mcp/
 
 ## License
 
-MIT - Created by Jeni (Work360) 🦞
+MIT - Created by Shalinda Jayasinghe ðŸ¦ž

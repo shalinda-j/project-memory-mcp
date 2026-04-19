@@ -1,4 +1,4 @@
-{
+﻿{
   "summary": "Project Memory MCP with IDE Log Integration",
   "version": "2.0.0",
   "status": "phase1_complete",
@@ -27,5 +27,5 @@
   },
   "created": "2026-04-19",
   "phase1_completed": "2026-04-19",
-  "author": "Jeni (Work360)"
+  "author": "Shalinda Jayasinghe"
 }
