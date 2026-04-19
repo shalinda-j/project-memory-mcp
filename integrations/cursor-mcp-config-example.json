@@ -1,0 +1,9 @@
+﻿{
+  ""mcpServers"": {
+    ""project-memory"": {
+      ""command"": ""node"",
+      ""args"": [""D:\\Autoboost\\project-memory-mcp\\dist\\index.js""],
+      ""env"": {}
+    }
+  }
+}

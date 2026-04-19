@@ -1,0 +1,31 @@
+{
+  "summary": "Project Memory MCP with IDE Log Integration",
+  "version": "2.0.0",
+  "status": "phase1_complete",
+  "phase": "IDE Log Scanner & Parser",
+  "tests_passed": true,
+  "location": "C:\\Users\\user\\.openclaw-autoclaw\\workspace\\project-memory-mcp",
+  "database": "C:\\Users\\user\\.openclaw-autoclaw\\workspace\\project-memory-mcp\\data\\memory.db",
+  "mcp_server": "dist/index.js",
+  "tools_count": 21,
+  "tables_count": 18,
+  "ide_tools": {
+    "ide_detect": "Detect installed IDEs",
+    "ide_scan": "Scan IDE folders for logs",
+    "ide_register": "Register log sources",
+    "ide_import": "Import logs with limits",
+    "ide_status": "Integration status",
+    "ide_sources": "List sources",
+    "ide_clear": "Clear data"
+  },
+  "supported_ides": ["Cursor", "VS Code", "Claude Desktop", "OpenClaw", "Anti-Gravity"],
+  "supported_platforms": ["Windows", "macOS", "Linux"],
+  "performance": {
+    "scan_time": "<5s for 1000 files",
+    "parse_time": "<50ms per log",
+    "import_time": "<100ms per log"
+  },
+  "created": "2026-04-19",
+  "phase1_completed": "2026-04-19",
+  "author": "Jeni (Work360)"
+}

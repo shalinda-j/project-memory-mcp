@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "project-memory": {
+      "command": "node",
+      "args": ["C:\\Users\\user\\.openclaw-autoclaw\\workspace\\project-memory-mcp\\dist\\index.js"]
+    }
+  }
+}

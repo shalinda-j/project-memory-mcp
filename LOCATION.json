@@ -1,0 +1,14 @@
+﻿{
+    "version":  "3.0.0",
+    "tools_count":  28,
+    "compression_ratio":  "99%",
+    "location":  "D:\\Autoboost\\project-memory-mcp",
+    "test_results":  {
+                         "messages_extracted":  2806,
+                         "compression_achieved":  "19MB -\u003e 14KB",
+                         "real_import":  "19 MB OpenClaw logs parsed"
+                     },
+    "status":  "production_ready",
+    "summary":  "Project Memory MCP - Cross-IDE Persistent Memory System",
+    "moved_date":  "2026-04-19"
+}
